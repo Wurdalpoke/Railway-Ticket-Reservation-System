@@ -3,7 +3,7 @@ import mysql.connector
 
 # Change the password below to your own MySQL root password
 mycon = mysql.connector.connect(host='localhost', user='root',
-                                password='Kk1234//',
+                                password='toor',
                                 database='railway_reservation')
 mycon.autocommit = True
 cursor = mycon.cursor()
